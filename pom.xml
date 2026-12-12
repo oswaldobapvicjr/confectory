@@ -55,9 +55,9 @@
         <slf4j.version>2.0.17</slf4j.version>
 
         <!-- Test dependencies -->
-        <junit.version>5.14.1</junit.version>
-        <junit-utils.version>1.10.0</junit-utils.version>
-        <mockito.version>5.21.0</mockito.version>
+        <junit.version>5.14.5</junit.version>
+        <junit-utils.version>1.11.0</junit-utils.version>
+        <mockito.version>5.25.0</mockito.version>
         <tinylog.version>2.6.2</tinylog.version>
         
     </properties>
